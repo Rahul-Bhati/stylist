@@ -3,7 +3,7 @@ import PagerView from 'react-native-pager-view';
 
 export default function ProfileCarousel({ slides }: { slides: any }) {
   return (
-    <View className="flex-1 pb-0 mb-0">
+    <View className="flex-1 pb-0 mb-10 w-[90%] mx-auto">
       <PagerView style={styles.container} initialPage={0}>
         {slides.map((slide: any, index: number) => (
           <View style={styles.page} key={index}>

@@ -22,23 +22,23 @@ export default function TabLayout() {
         },
         tabBarActiveTintColor: '#FFFFFF',
         tabBarInactiveTintColor: '#666666',
-        // tabBarBackground: () => (
-        //   <BlurView
-        //     intensity={80}
-        //     tint="dark"
-        //     experimentalBlurMethod="dimezisBlurView"
-        //     style={{
-        //       position: 'absolute',
-        //       left: 0,
-        //       right: 0,
-        //       bottom: 0,
-        //       borderTopLeftRadius: 20,
-        //       borderTopRightRadius: 20,
-        //       backgroundColor: 'rgba(0, 0, 0, 0.3)',
-        //       overflow: 'hidden',
-        //     }}
-        //   />
-        // ),
+        tabBarBackground: () => (
+          <BlurView
+            intensity={80}
+            tint="dark"
+            experimentalBlurMethod="dimezisBlurView"
+            style={{
+              position: 'absolute',
+              left: 0,
+              right: 0,
+              bottom: 0,
+              borderTopLeftRadius: 20,
+              borderTopRightRadius: 20,
+              backgroundColor: 'rgba(0, 0, 0, 0.3)',
+              overflow: 'hidden',
+            }}
+          />
+        ),
       }}
     >
       <Tabs.Screen

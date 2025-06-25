@@ -16,10 +16,11 @@ export default function RootLayout() {
     "WorkSans-Regular": require("../assets/fonts/WorkSans-Regular.ttf"),
     "WorkSans-Bold": require("../assets/fonts/WorkSans-Bold.ttf"),
     "WorkSans-Medium": require("../assets/fonts/WorkSans-Medium.ttf"),
-    "Thunder-Thin": require("../assets/fonts/Thunder-ThinHC.ttf"),
-    "Thunder-Bold": require("../assets/fonts/Thunder-BoldHC.ttf"),
-    "Thunder-SemiBold": require("../assets/fonts/Thunder-SemiBoldHC.ttf"),
-    "Thunder-Medium": require("../assets/fonts/Thunder-MediumHC.ttf"),
+    "Thunder": require("../assets/fonts/Thunder-LC.ttf"),
+    "Thunder-Bold": require("../assets/fonts/Thunder-BoldLC.ttf"),
+    "Thunder-SemiBold": require("../assets/fonts/Thunder-SemiBoldLC.ttf"),
+    "Thunder-Medium": require("../assets/fonts/Thunder-MediumLC.ttf"),
+    "Thunder-ExtraBold": require("../assets/fonts/Thunder-ExtraBoldLC.ttf"),
   });
 
   useEffect(() => {
